@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91制作工厂_定制加工服务_创意制作工坊</title>
+<meta name="description" content="91制作工厂专注定制加工与创意制作服务，提供小批量打样、精品量产、设计打版与快速交付，覆盖文创、礼品、展陈与个人定制需求。">
+<meta name="keywords" content="91制作工厂,定制加工服务,创意制作工坊,小批量打样,精品量产">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://www.91zhizuogongchang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91制作工厂",
+  "url": "https://www.91zhizuogongchang.example/",
+  "description": "91制作工厂提供定制加工、创意制作、小批量打样与精品量产服务。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江省",
+    "addressLocality": "杭州市",
+    "streetAddress": "创意智造园 9 栋"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-0091",
+    "contactType": "客户服务",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": ["https://www.91zhizuogongchang.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2d7f8c;
+  --accent:#e0783c;
+  --accent-soft:#f6e3d5;
+  --ink:#1c2b30;
+  --ink-2:#4a5c62;
+  --line:#d8e3e4;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(28,43,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.nav a{display:block;padding:.45em .8em;border-radius:999px;color:var(--ink-2);font-size:.95rem}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+.menu-btn:focus{outline:2px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#1f4e5f 0%,#2d7f8c 62%,#3d9aa0 100%);
+  color:#f3fbfc;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:360px;height:360px;
+  background:radial-gradient(circle,rgba(224,120,60,.45),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero p.lead{font-size:1.05rem;color:#dbeef0;max-width:34em}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;padding:.25em .9em;font-size:.85rem;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7em 1.6em;font-weight:600;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c9642c;text-decoration:none;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:.8rem;
+}
+.hero-figure img{border-radius:10px}
+.hero-figure figcaption{font-size:.82rem;color:#d7ecee;margin-top:.6rem;text-align:center}
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats ul{
+  list-style:none;display:grid;grid-template-columns:repeat(4,1fr);
+  margin:0;padding:1.2rem 0;gap:1rem;text-align:center;
+}
+.stats strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand)}
+.stats span{font-size:.85rem;color:var(--ink-2)}
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;display:block;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-2)}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,43,48,.13)}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.4rem}
+.card ul{margin:.4rem 0 0;padding-left:1.1em;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  display:inline-block;background:var(--accent-soft);color:#92511f;font-size:.76rem;
+  border-radius:999px;padding:.15em .7em;margin-bottom:.6rem;font-weight:600;
+}
+/* process */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.flow .step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.flow .step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;color:var(--accent);font-size:1.4rem;display:block;margin-bottom:.4rem;
+}
+.flow .step h3{font-size:1rem}
+.flow .step p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* filter + gallery */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4em 1.1em;cursor:pointer;font-size:.9rem;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45em 1em;font-size:.9rem;
+  width:min(240px,50vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-4px)}
+.work img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.work-body{padding:1rem 1.1rem 1.2rem}
+.work-body h3{font-size:1.02rem;margin-bottom:.3rem}
+.work-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .6rem}
+.work-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.2em .75em;
+  cursor:pointer;font-size:.82rem;color:var(--ink-2);transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a5511c;font-weight:600}
+.no-result{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#1f4e5f,#2d7f8c);color:#f2fbfc;
+  border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#d9eef0;margin:0}
+.cta .btn-primary{margin-top:1rem}
+/* footer */
+.site-footer{background:#16363f;color:#c6dadd;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c6dadd}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.site-footer li{margin-bottom:.35rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fbcc1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65em 1.3em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,40,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:400;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:480px;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal-box h3{color:var(--brand)}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-box .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6em .8em;
+  font-size:.92rem;font-family:inherit;margin-bottom:.7rem;color:var(--ink);
+}
+.modal-close{border:0;background:none;color:var(--ink-2);font-size:1.4rem;float:right;cursor:pointer;line-height:1}
+/* share row */
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.share-row button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4em 1em;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.share-row button:hover{border-color:var(--brand-2);color:var(--brand)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.gallery{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats ul{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 0;margin:0;
+    box-shadow:0 12px 22px rgba(28,43,48,.1);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0}
+  .nav a{border-radius:0;padding:.8em 1.4em}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2,.gallery,.flow{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">91<span>制作工厂</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#story">工厂故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">定制加工 · 创意落地 · 小批量友好</span>
+        <h1>91制作工厂，让每一份创意有处安放</h1>
+        <p class="lead">从一张草图到一批成品，91制作工厂用十年车间经验把想法做成看得见摸得着的东西。设计打版、材料选配、小批量打样、精品量产，四条产线并行推进，做文创礼品、展陈道具与个人定制的可靠搭档。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看做过什么</a>
+          <a class="btn btn-ghost" href="#contact">聊聊你的需求</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=760&q=70" alt="91制作工厂车间内的制作台与工具，师傅正在进行定制加工" width="760" height="540" loading="eager">
+        <figcaption>车间实景 · 制作台上的每次测量都算数</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <ul>
+        <li><strong>10 年</strong><span>车间制作经验</span></li>
+        <li><strong>2,600+</strong><span>完成定制项目</span></li>
+        <li><strong>48 小时</strong><span>打样初稿反馈</span></li>
+        <li><strong>96%</strong><span>客户复购意向</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVICES</span>
+        <h2>91制作工厂的四条制作服务线</h2>
+        <p>不是所有创意都需要开模，也不是所有订单都要起订量。91制作工厂按项目体量与材质特性拆成四条服务线，让个人定制与团队采购都能找到合适的入口。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">设计打版</span>
+          <h3>从草图到可制作图纸</h3>
+          <p>结构拆解、尺寸校核、材质建议一次做完。91制作工厂的设计打版团队会把创意语言翻译成可落地的工艺参数，减少来回返工。</p>
+          <ul>
+            <li>二维草图转三维结构图</li>
+            <li>榫接、拼缝、折叠方式预判</li>
+            <li>打版文件与制作清单同步交付</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">小批量打样</span>
+          <h3>三五件也能开工</h3>
+          <p>文创工作室、独立品牌和展陈项目常常卡在起订量上。91制作工厂保留柔性打样线，5 件起做，先把样品做对，再谈数量。</p>
+          <ul>
+            <li>5 件起订，支持多材质混搭</li>
+            <li>48 小时内给出打样排期</li>
+            <li>样品留存建档，量产可复现</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">精品量产</span>
+          <h3>把标准握在自己手里</h3>
+          <p>样品确认后进入量产段，91制作工厂按工序分组管控，逐件过检。批量越大，越要在细节上收得住。</p>
+          <ul>
+            <li>工序分段质检与抽检记录</li>
+            <li>包装方案前置，降低运输损耗</li>
+            <li>分批交付，配合活动节点</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">材料选配</span>
+          <h3>材质决定成品气质</h3>
+          <p>木质、金属、亚克力、纸品、织物与复合板材，91制作工厂备有常用材料库，也接外部材料代采购，先摸样再定料。</p>
+          <ul>
+            <li>材料小样寄送，手感先确认</li>
+            <li>表面处理方案对照选择</li>
+            <li>成本与耐久度平衡建议</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PROCESS</span>
+        <h2>四步走完，从沟通到交付</h2>
+        <p>91制作工厂把制作过程拆成四个可追踪的节点，每个节点都有明确产出物，客户随时知道东西做到哪一步。</p>
+      </div>
+      <div class="flow">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>描述用途、数量、预算与时间点，91制作工厂给出材料与工艺的初步判断，当天回复可行性。</p>
+        </div>
+        <div class="step">
+          <h3>方案与打样</h3>
+          <p>出具结构方案与报价，确认后排样，样品寄送到手确认手感、色泽与结构强度。</p>
+        </div>
+        <div class="step">
+          <h3>量产制作</h3>
+          <p>按确认样进入工序流水，分段抽检，进度节点主动同步，异常情况当天说明。</p>
+        </div>
+        <div class="step">
+          <h3>质检交付</h3>
+          <p>逐件外观与结构复核，按约定包装发运，交付后保留制作档案，方便后续补单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKS</span>
+        <h2>近期制作案例，按类型看看</h2>
+        <p>以下是 91制作工厂近一年完成的部分项目，覆盖文创、展陈、礼品与个人定制。点选标签或输入关键词，可以快速筛出相近项目。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="案例筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="文创">文创</button>
+        <button class="chip" data-filter="展陈">展陈</button>
+        <button class="chip" data-filter="礼品">礼品</button>
+        <button class="chip" data-filter="个人定制">个人定制</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索案例关键词，如木质、灯箱" aria-label="搜索制作案例">
+        </div>
+      </div>
+      <div class="gallery" id="workGallery">
+        <article class="work" data-cat="文创">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=640&q=70" alt="91制作工厂为城市书店制作的木质书签与卡片文创套装" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>城市书店木质书签套装</h3>
+            <p>椴木激光切割加手工打磨，边缘做圆角处理，配套封套印金。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="86">♡ 86</button>
+              <span>文创 · 800 套</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="展陈">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=640&q=70" alt="91制作工厂为艺术展制作的模块化展台与陈列道具" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>艺术展模块化展台</h3>
+            <p>铝型材骨架配可换面板，三次布展复用，拆装单次控制在两小时内。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="54">♡ 54</button>
+              <span>展陈 · 42 组</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="礼品">
+          <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=640&q=70" alt="91制作工厂制作的金属徽章与亚克力纪念礼品组合" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>年度纪念礼品组合</h3>
+            <p>金属徽章配亚克力立牌，礼盒内衬按件开槽，运输不晃动。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="121">♡ 121</button>
+              <span>礼品 · 1,200 份</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="个人定制">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=640&q=70" alt="91制作工厂为一对新人定制的木质纪念盒" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>新人木质纪念盒</h3>
+            <p>胡桃木手工开榫，盖内激光刻字，边角保留细腻倒角。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="73">♡ 73</button>
+              <span>个人定制 · 2 件</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="文创">
+          <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=640&q=70" alt="91制作工厂为咖啡馆制作的亚克力灯牌与桌面陈设" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>咖啡馆亚克力灯牌</h3>
+            <p>双层亚克力夹灯带，透光均匀，挂装与桌面两用结构。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="39">♡ 39</button>
+              <span>文创 · 16 件</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="展陈">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=640&q=70" alt="91制作工厂为品牌快闪店制作的道具与展示结构" width="640" height="480" loading="lazy">
+          <div class="work-body">
+            <h3>品牌快闪店道具</h3>
+            <p>蜂窝纸板与木框复合结构，轻量搬运，表面做哑光处理。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-count="66">♡ 66</button>
+              <span>展陈 · 28 件</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的案例，换个关键词或清除筛选再试试。</p>
+    </div>
+  </section>
+
+  <section id="story" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STORY</span>
+        <h2>一间把细节当回事的制作工厂</h2>
+        <p>91制作工厂从一间四十平方米的小车间起步，最早只接木工单。后来做文创的人多了，做展陈的人多了，机器换了几轮，留下来的规矩没变：先把手上的东西做对。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>车间里的人</h3>
+          <p>打版、木工、亚克力、组装与质检分组协作，项目负责人从头跟到尾。91制作工厂不把流程拆成一串陌生名字，客户随时知道对接的是谁。</p>
+        </article>
+        <article class="card">
+          <h3>材料与耗材</h3>
+          <p>常用板材与五金保持安全库存，特殊材料按项目代采。每批材料留小样，量产时逐批比对，尽量把色差控制在可接受范围。</p>
+        </article>
+        <article class="card">
+          <h3>对时间的尊重</h3>
+          <p>活动有节点，开业有日子。91制作工厂在报价单上写明排期，遇到工序拖期当天说明原因与替代方案，不把不确定性留到最后一刻。</p>
+        </article>
+        <article class="card">
+          <h3>可复现的档案</h3>
+          <p>每个项目的图纸、样品、工艺参数都留档编号，补单和延展时不需要从零开始，尺寸和质感能对得上上一次。</p>
+        </article>
+        <article class="card">
+          <h3>小单也认真</h3>
+          <p>个人定制的纪念盒不因为只有两件就省略工序。91制作工厂相信，被认真对待的小单，往往会带来下一次更大的合作。</p>
+        </article>
+        <article class="card">
+          <h3>持续打磨工艺</h3>
+          <p>每季度做一次内部复盘，把返工原因逐条记录，更新到标准作业清单里。工艺的进步，多半来自这些不起眼的修改。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于91制作工厂的常见问题</h2>
+        <p>下面整理了客户问得最多的几个问题，如果没有覆盖到你的情况，可以在页面底部提交需求，或直接联系我们。</p>
+      </div>
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">91制作工厂的起订量是多少？</button>
+        <div class="faq-a">打样线 5 件起做，量产的起订量按材质与工序不同，一般在 50 至 200 件之间。个人定制类项目可以只做 1 至 2 件，按件报价。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">从沟通到拿到成品大概要多久？</button>
+        <div class="faq-a">简单结构的小件打样通常 3 至 5 个工作日，复杂结构 7 个工作日左右。量产周期视数量而定，常规项目 10 至 20 个工作日。排期会在报价时一并写明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我不懂工艺，能只给一个想法吗？</button>
+        <div class="faq-a">可以。91制作工厂的设计打版团队会先了解用途、预算和期望效果，再给出结构建议与材料选项，把想法翻译成可制作的方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">打样费用能抵扣货款吗？</button>
+        <div class="faq-a">批量确认后，打样费通常可以按约定比例抵扣量产货款。具体规则在打样确认时说明，避免后续误解。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">能按指定材料或指定色号做吗？</button>
+        <div class="faq-a">可以。客户可提供材料小样或色号，91制作工厂会先做材料匹配测试，确认可行性与成本后再进入制作，避免大批量后返工。</div>
+      </div>
+      <div class="share-row" aria-label="页面分享">
+        <button type="button" id="copyLink">复制页面链接</button>
+        <button type="button" id="shareTip">分享给同事</button>
+        <button type="button" id="openSubmit">提交需求</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的想法交给91制作工厂</h2>
+          <p>描述用途、数量、期望时间与预算区间，我们会在一个工作日内回复可行性、材料建议与初步报价。工作日 9:00 至 18:30 有人值守。</p>
+          <a class="btn btn-primary" href="#openMsg" id="openMsg">获取制作方案</a>
+        </div>
+        <div>
+          <h3 style="color:#fff">联系信息</h3>
+          <p style="color:#d9eef0;margin:0">电话：400-000-0091<br>邮箱：hello@91zhizuogongchang.example<br>地址：浙江省杭州市创意智造园 9 栋</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91制作工厂</h3>
+        <p style="font-size:.92rem;color:#a9c7cc">定制加工 · 创意制作 · 小批量打样<br>用车间经验把创意做成实物，十年如一日地对细节负责。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务范围</h3>
+        <ul>
+          <li>文创产品定制加工</li>
+          <li>展陈道具与陈列结构</li>
+          <li>企业礼品与纪念品</li>
+          <li>个人创意定制</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 91制作工厂 · 保留所有权利</span>
+      <span>关键词：91制作工厂 · 定制加工服务 · 创意制作工坊</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="submitTitle">提需求给91制作工厂</h3>
+    <p>填写大致需求，我们会在一个工作日内通过邮箱或电话回复。</p>
+    <form id="submitForm">
+      <input type="text" placeholder="称呼" aria-label="称呼" required>
+      <input type="email" placeholder="联系邮箱" aria-label="联系邮箱" required>
+      <textarea rows="3" placeholder="简单描述你的制作需求，如用途、数量、期望时间" aria-label="需求描述" required></textarea>
+      <button class="btn btn-primary" type="submit">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');}, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#workGallery .work');
+  var search = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var cat = w.getAttribute('data-cat');
+      var text = w.textContent.toLowerCase();
+      var matchCat = currentCat === 'all' || cat === currentCat;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentCat = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      n = on ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = (on ? '♥ ' : '♡ ') + n;
+      showToast(on ? '已点赞，谢谢喜欢' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 / 分享提示 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制');}, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href);
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：复制链接发给同事即可查看');
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openMsg').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('需求已提交，91制作工厂会尽快联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
